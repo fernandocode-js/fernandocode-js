@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Olá! Eu sou o Fernando
 
-<!--
-**fernandocode-js/fernandocode-js** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor de Software | 🚀 Apaixonado por Programação
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim  
+🎓 Formado em  **Análise e Desenvolvimento de Sistemas**  
+🔹 Apaixonado por **desenvolvimento de software**  
+🔹 Focado em aprender **Node.js** e outras tecnologias de backend  
+🔹 Buscando aprimorar habilidades de **desenvolvimento ágil** e **boas práticas de programação**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas  
+🔹 **Linguagens:** JavaScript (NodeJS, NestJS)  
+🔹 **Frameworks e Ferramentas:** VS Code  
+🔹 **Banco de Dados:** MySQL, Oracle, SQL Server  
+🔹 **DevOps:** Docker 
+🔹 **Metodologias Ágeis:**
+
+## 📊 GitHub Stats  
+![Fernando's GitHub stats](https://github-readme-stats.vercel.app/api?username=devfernandodev&show_icons=true&theme=radical)  
+
+## 📫 Entre em contato comigo  
+📩 Email: [luisfeferrari.ti@gmail.com](mailto:luisfeferrari.ti@gmail.com)  
+🔗 LinkedIn: [www.linkedin.com/in/luisfeferrari](www.linkedin.com/in/luisfeferrari)  
