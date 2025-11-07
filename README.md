@@ -11,7 +11,7 @@
 ## 🛠️ Tecnologias e Ferramentas  
 🔹 **Linguagens:** JavaScript (NodeJS, NestJS)  
 🔹 **Frameworks e Ferramentas:** VS Code  
-🔹 **Banco de Dados:** MySQL, Oracle, SQL Server  
+🔹 **Banco de Dados:** MySQL, Oracle, SQL Server, SQLite  
 🔹 **DevOps:** Docker 
 🔹 **Metodologias Ágeis:**
 
@@ -20,4 +20,4 @@
 
 ## 📫 Entre em contato comigo  
 📩 Email: [luisfeferrari.ti@gmail.com](mailto:luisfeferrari.ti@gmail.com)  
-🔗 LinkedIn: [www.linkedin.com/in/luisfeferrari](www.linkedin.com/in/luisfeferrari)  
+🔗 LinkedIn: [www.linkedin.com/in/luisfeferrari](www.linkedin.com/in/luisfeferrari-ti)  
